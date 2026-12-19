@@ -7,6 +7,8 @@ class Solution {
            
             if(temp.equals(s))
             return true;
+            if(temp.length()>s.length())
+            return false;
         }
         return false;
     }
