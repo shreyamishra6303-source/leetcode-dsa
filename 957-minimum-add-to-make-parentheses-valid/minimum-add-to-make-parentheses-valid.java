@@ -1,5 +1,7 @@
 class Solution {
     public int minAddToMakeValid(String s) {
+        if(s.length()==1)
+        return 1;
         Stack<Character> s1=new Stack<>();
         int count=0;
         for(int i=0;i<s.length();i++)
