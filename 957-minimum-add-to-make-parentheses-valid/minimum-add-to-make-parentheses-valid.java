@@ -7,7 +7,10 @@ class Solution {
         for(int i=0;i<s.length();i++)
         {
             if(s.charAt(i)=='(')
+            {
             s1.push(s.charAt(i));
+            continue;
+            }
             else
             {
                if(!s1.isEmpty())
