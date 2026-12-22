@@ -3,11 +3,11 @@ class Solution {
         HashMap<Character,Integer> map=new HashMap<>();
         for(int i=0;i<s.length();i++)
         {
-            char ch=s.charAt(i);
-            if(map.containsKey(ch))
-            map.put(ch,map.get(ch)+1);
+            char c=s.charAt(i);
+            if(map.containsKey(c))
+            map.put(c,map.get(c)+1);
             else
-            map.put(ch,1);
+            map.put(c,1);
         }
         
         int diff=map.size()-k;
